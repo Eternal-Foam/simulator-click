@@ -1,0 +1,35 @@
+# 图片文件夹路径：存放用于图像识别的图片资源
+image_folder=D:\picture\jltx
+
+# 识别置信度阈值：只有当识别准确率高于此值(0-1之间)时才认为识别成功
+confidence=0.85
+
+# 尝试次数：当识别失败时，最大重试次数
+attempts=40
+
+# 冷却时间：每次尝试之间的间隔时间(单位：秒)
+cooldown=0.1
+
+# 延迟时间：操作执行后的等待时间(单位：秒)，用于等待界面响应
+delay=0.3
+
+# 最大偏移比例：识别目标位置的最大允许偏移比例(0-1之间)
+max_offset_ratio=0.3
+
+# 滑动距离：执行滑动操作时的距离(单位：像素)
+swipe_distance=1000
+
+# 滑动持续时间：滑动操作从开始到结束的时间(单位：毫秒)
+swipe_duration=1000
+
+# 模拟器等待时间：启动模拟器后等待其就绪的时间(单位：秒)
+emulator_wait=30
+
+# 模拟器可执行文件路径：指定模拟器程序的位置
+emulator_path=D:\MuMu\nx_device\12.0\shell\MuMuNxDevice.exe
+
+# ADB工具路径：Android调试桥工具的位置，用于与模拟器/设备通信
+adb_path=D:\MuMu\nx_device\12.0\shell\adb.exe
+
+# 设备ID：连接的Android设备或模拟器的标识符，格式通常为IP:端口
+device_id=127.0.0.1:16384
