@@ -1,5 +1,5 @@
-#ADB 模拟器自动化工具
-简介 / Introduction
+## ADB 模拟器自动化工具
+# 简介 / Introduction
 ADB 模拟器自动化工具是一个基于 Python 的脚本，用于通过 ADB 命令控制安卓模拟器执行自动化任务。它通过图像识别技术定位屏幕上的元素，并执行点击、滑动、长按等操作。
 
 The ADB Emulator Automation Tool is a Python-based script for automating tasks on Android emulators using ADB commands. It utilizes image recognition technology to locate elements on the screen and perform actions such as clicking, swiping, and long-pressing.
@@ -106,7 +106,7 @@ Action number explanation:
 5: Swipe down
 
 6: Long press
- 配置文件 / Configuration File
+# 配置文件 / Configuration File
 首次运行时会在脚本同目录生成 config.txt，包含以下可配置参数：
 
 image_folder：图片文件夹路径
@@ -158,7 +158,7 @@ emulator_path: Emulator executable path
 adb_path: ADB executable path
 
 device_id: Emulator device ID
-运行脚本 / Running the Script
+# 运行脚本 / Running the Script
 python adb_automation.py
 脚本会自动：
 
@@ -192,7 +192,7 @@ simulator-click.exe --add-startup
 Remove from startup:
 python simulator-click.py --remove-startup
 simulator-click.exe --remove-startup
-注意事项 / Notes
+# 注意事项 / Notes
 确保模拟器已启用USB调试
 
 图片尺寸应与屏幕分辨率匹配
@@ -208,3 +208,13 @@ Image dimensions should match screen resolution
 Logs are saved in the logs folder under script directory
 
 Supports .png, .jpg, .jpeg, .gif, .bmp image formats
+
+# 写在最后
+本项目原意是为想要制作模拟器脚本的用户提供零代码的方案
+因为本项目图片识别十分简单，实际上使用会有很多问题。
+简单的使用流程：
+下载zip
+修改config.txt中参数，如图片文件夹，adb.exe文件地址
+用snipaste或其他工具截图保存在图片文件夹内
+用tool.exe修改文件名，根据需要，使用# @特殊命名法实现循环等效果
+执行simulator-click.exe，也可以根据上面文档调整为开机自启
