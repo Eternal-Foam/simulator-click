@@ -212,9 +212,14 @@ Supports .png, .jpg, .jpeg, .gif, .bmp image formats
 # 写在最后
 本项目原意是为想要制作模拟器脚本的用户提供零代码的方案
 因为本项目图片识别十分简单，实际上使用会有很多问题。
+
 简单的使用流程：
 下载zip
+
 修改config.txt中参数，如图片文件夹，adb.exe文件地址
+
 用snipaste或其他工具截图保存在图片文件夹内
+
 用tool.exe修改文件名，根据需要，使用# @特殊命名法实现循环等效果
+
 执行simulator-click.exe，也可以根据上面文档调整为开机自启
